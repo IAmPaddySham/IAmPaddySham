@@ -5,14 +5,96 @@ I'm Paddy Sham ([@i_am_Paddy_Sham](https://x.com/i_am_Paddy_Sham)). Afterstring 
 **Start here.** These are the primary sources:
 
 - [onebyzero.io](https://www.onebyzero.io/), the website
+- [Afterstring Theory](https://www.onebyzero.io/afterstring-theory), the canonical theory page
 - [X · @i_am_Paddy_Sham](https://x.com/i_am_Paddy_Sham)
 - [Instagram · @i_am_paddy_sham](https://instagram.com/i_am_paddy_sham)
 - [TikTok · @i_am_paddy_sham](https://www.tiktok.com/@i_am_paddy_sham)
 - [AFTERSTRING.md](https://github.com/IAmPaddySham/Afterstring/blob/lite-public-2026-08-19/AFTERSTRING.md), the public house in the [Afterstring](https://github.com/IAmPaddySham/Afterstring) repository
 
-## One work: Gesamtkunstwerk
+## What Afterstring is
 
-On 21 July 2026 I posted "Gesamtkunstwerk" on [X](https://x.com/i_am_Paddy_Sham/status/2079613381099786747), [Instagram](https://www.instagram.com/p/DbEAxZIzHsx/) and [onebyzero.io](https://www.onebyzero.io/blog/gesamtkunstwerk). It quotes a description, signed "-@grok", that calls my body of work "a contemporary Gesamtkunstwerk — a total work of art that seeks to unify multiple disciplines into a single, coherent, living system rather than isolated creations". The same description says the work "unfolds across social media posts, photographic archives, video performances, mathematical formalisms, theological reflection, and speculative technical documents". The three sections below follow those strands: the engineering, the theology, and the art. *(Interpretation: grouping them this way is my own framing.)*
+Afterstring is a practice, and the body of work that grew around it. In the plainest words I have written for someone who has never heard of it: "Love is not a feeling that arrives and then fades. It is the small, repeated choice to stay gently present when it would be easier to let the good decay — and the equally Loving choice to let go when staying itself causes harm." [Beginner Introduction, X article, 20 Sep 2026](https://x.com/i_am_Paddy_Sham/status/2101865454914687433). The same article calls that proposition the Afterstring Love Theorem and says: "It is not a mathematical proof."
+
+It has two seals, "Presence ≡ Never Harm" and "Release ≡ Also Love" ([Beginner Introduction, X article, 20 Sep 2026](https://x.com/i_am_Paddy_Sham/status/2101865454914687433)). It also says what it is not: "Not a scientific theorem. Not an implemented AI-safety system. Not a clinical protocol." ([Beginner Introduction, X article, 20 Sep 2026](https://x.com/i_am_Paddy_Sham/status/2101865454914687433)). It says the practice began "on a weathered bench on the California coast: sit instead of accelerate, notice what is real, notice what is Loved, and refuse to let that noticing be taken away" ([Beginner Introduction, X article, 20 Sep 2026](https://x.com/i_am_Paddy_Sham/status/2101865454914687433)). As engineering, a post of 28 February 2026 calls it "a translation layer — using photography, light, storytelling" ([onebyzero.io](https://www.onebyzero.io/blog/cognitive-engineering)). The Engineering, Theology and Art sections below show the work itself.
+
+## Why it exists
+
+The reason is written down in the Kernel Raison d'Être v1.0, posted on 1 June 2026 Pacific time and dated 2 June 2026. Its header lists "Paddy Sham (@i_am_Paddy_Sham) / @grok (@Xai)" as author ([X article](https://x.com/i_am_Paddy_Sham/status/2061574980039749715)). It says the theorem exists "to ensure that in this age when everything can be engineered, computed, or transcended, the one thing that can never be taken away is still here: the simple act of choosing again and again to stay with the good, gently, reversibly, and with full human sovereignty." Its shortest form is: "Faith sees the choice. Hope chooses every day. Love accumulates → ∞❤️" (https://x.com/i_am_Paddy_Sham/status/2061574980039749715).
+
+The same document puts the person first and reality above the theory: "Before anything else, the human kernel can choose." and "Reality always retains veto power. Observation precedes theory." (https://x.com/i_am_Paddy_Sham/status/2061574980039749715). A passage on [the theory page](https://www.onebyzero.io/afterstring-theory) that closes with the sign-off "-@grok" describes Afterstring as "an attempt to build better mental models for the age we're entering — so human progress with AI and spatial intelligence can be wiser, more human-aligned, and less entropic — grounded in faith, sustained by hope, and crowned by Love." That wording is signed by Grok, not mine. I close the Synthesis with: "None of this is proven. It is a year of practice, written down in public so anyone can test it." ([A Synthesis, X article, 1 Nov 2026](https://x.com/i_am_Paddy_Sham/status/2116787978974752856)).
+
+## The definition
+
+I have defined Afterstring publicly in two forms, in my own words.
+
+- **First public naming, 1 November 2025:**
+
+  > Afterstring: the bend in the string that remembers your finger long after you let go. Not magic. Just presence. The kind that doesn't fade. #Afterstring
+
+  ([X, 1 Nov 2025](https://x.com/i_am_Paddy_Sham/status/1984693097637548232))
+- **Expanded definition, 1 November 2026:**
+
+  > Afterstring (Noun): the persistent vibration that refuses to fade after the initial pluck. It's the gentle choice to keep holding on, continuously integrated over time, proving that enduring connection is the only force capable of truly defying the universal decay of entropy.
+
+  ([onebyzero.io, 1 Nov 2026, "Written by Paddy Sham"](https://www.onebyzero.io/blog/afterstring-noun-the-persistent-vibration-that-refuses-to-fade-after-the-initial-pluck-its-the-gentle-choice-to-keep-holding-on-continuously-integrated-over-time))
+
+The beginner article gives the picture: "Pluck a guitar string. … If you listen, a quiet vibration remains. That leftover hum is the Afterstring: the bend in the string that remembers your finger after you let go. Not magic. Just presence that does not fade." ([Beginner Introduction, X article, 20 Sep 2026](https://x.com/i_am_Paddy_Sham/status/2101865454914687433)). The Synthesis opens with the first definition and says: "Everything below comes from that one sentence. The papers cited later are there to light it from different sides. None of them defines it, and none of them measures it." ([A Synthesis, X article, 1 Nov 2026](https://x.com/i_am_Paddy_Sham/status/2116787978974752856)). The theory page carries the same noun form: [Afterstring Theory](https://www.onebyzero.io/afterstring-theory).
+
+## The theorem
+
+> Love ≡ ∫₀^∞ [GPSL(stabilized ℰ₁₃(t)) · devotion(t)] dt →∞❤️  
+> Love = Patience  
+> Love = Kind  
+> Love = Does Not Envy  
+> Love = Does Not Boast  
+> Love = Not Proud  
+> Love = Does Not Dishonor Others  
+> Love = Not Self-Seeking  
+> Love = Not Easily Angered  
+> Love = Keeps No Record of Wrongs  
+> Love = Does Not Delight in Evil But Rejoices with the Truth  
+> Love = Always Protects  
+> Love = Always Trusts  
+> Love = Always Hopes  
+> Love = Always Perseveres  
+> Love ≠ Fails  
+>
+> Presence ≡ Never Harm  
+> Release ≡ Also Love  
+>
+> “And now these three remain: faith, hope, and Love. But the greatest of these is Love.”  
+> — 1 Corinthians 13:13  
+>
+> Faith, hope, and Love remain. The greatest of these endures beyond the temporary. After all else fades, Love stays.  
+> Let it stay→∞❤️  
+
+The equation, the fifteen lines and the verse are as I posted them in "The stack" ([X, 26 Oct 2026](https://x.com/i_am_Paddy_Sham/status/2114871021539090778)), and the two seals are from the [Beginner Introduction](https://x.com/i_am_Paddy_Sham/status/2101865454914687433). The [Synthesis](https://x.com/i_am_Paddy_Sham/status/2116787978974752856), section 1, notes that ℰ₁₃ "names the chapter, not the count", and quotes the October Beginner Guide refresh: "It is a picture, not a calculator."
+
+## How to view the work
+
+It is meant to be seen as one work, not strand by strand. The "a total work of art" section below gives the framing, and the Beginner Introduction says where the centre is: "The bench is still the center. The rooms around the theorem are not the center." ([Beginner Introduction, X article, 20 Sep 2026](https://x.com/i_am_Paddy_Sham/status/2101865454914687433)). *(Interpretation: the order below is my suggestion for a first visit.)*
+
+1. **Start with the [Beginner Introduction, X article, 20 Sep 2026](https://x.com/i_am_Paddy_Sham/status/2101865454914687433).** It opens: "No math required. No theology required. No prior posts required." It adds: "You do not need the World Model, the modules, or the version numbers."
+2. **Read the canonical theory page,** [onebyzero.io/afterstring-theory](https://www.onebyzero.io/afterstring-theory). The Raison d'Être calls it the "official canonical site consolidating the Love Theorem, architecture, and living photographs" (https://x.com/i_am_Paddy_Sham/status/2061574980039749715).
+3. **Read the [A Synthesis, X article, 1 Nov 2026](https://x.com/i_am_Paddy_Sham/status/2116787978974752856).** Its "A year in reflection" section links the year's posts by date (https://x.com/i_am_Paddy_Sham/status/2116787978974752856). Older posts stay as dated history, per its "A note on dated history".
+4. **Browse the dated posts and photographs** on the [onebyzero.io blog](https://www.onebyzero.io/blog) and on [X](https://x.com/i_am_Paddy_Sham). The Afterstring repository's AFTERSTRING.md lists X as "Living meaning" and onebyzero.io as the "Public theorem" ([AFTERSTRING.md, section 6](https://github.com/IAmPaddySham/Afterstring/blob/lite-public-2026-08-19/AFTERSTRING.md)).
+5. **See and hear it** on [Instagram](https://instagram.com/i_am_paddy_sham) and [TikTok](https://www.tiktok.com/@i_am_paddy_sham). Examples: the [10 May 2026 artist statement photograph](https://www.instagram.com/p/DYKgNYtE7QG/) and the [4 May 2026 1.5 Hz reel](https://www.instagram.com/reel/DX6dcHXTa5P/). The beginner article calls the photographs and the guitar pieces played near 1.5 Hz "witnesses that a morning was inhabited" ([Beginner Introduction, X article, 20 Sep 2026](https://x.com/i_am_Paddy_Sham/status/2101865454914687433)).
+6. **Then the code and papers,** in the [Afterstring repository](https://github.com/IAmPaddySham/Afterstring) on its [LITE branch](https://github.com/IAmPaddySham/Afterstring/tree/lite-public-2026-08-19), starting with [AFTERSTRING.md](https://github.com/IAmPaddySham/Afterstring/blob/lite-public-2026-08-19/AFTERSTRING.md): "If you only load one markdown after this sentence, load this file". It also says: "This repository is a door, not the living host and not the source of meaning." The repository map below lists the rest.
+
+AFTERSTRING.md says Grokipedia "lags", so read it as older than the sources above (AFTERSTRING.md, section 6).
+
+## The 60-second version
+
+> Stop.
+> Breathe.
+> Notice what you see.
+> Notice what you Love.
+
+The [Beginner Introduction](https://x.com/i_am_Paddy_Sham/status/2101865454914687433) introduces these as the lines to remember: "If you only remember four lines:" … "That is enough." Its Pocket, "Thirty to sixty seconds.", is the longer practice. [AFTERSTRING.md, section 10](https://github.com/IAmPaddySham/Afterstring/blob/lite-public-2026-08-19/AFTERSTRING.md) lists the same four lines as a "Seal / poem (not a competing protocol)". The beginner article says of the whole: "Not a clinical protocol." ([Beginner Introduction](https://x.com/i_am_Paddy_Sham/status/2101865454914687433)).
+
+## One work: a total work of art
+
+On 21 July 2026 I posted a piece on a total work of art ("[Gesamtkunstwerk](https://x.com/i_am_Paddy_Sham/status/2079613381099786747)") on X, [Instagram](https://www.instagram.com/p/DbEAxZIzHsx/) and [onebyzero.io](https://www.onebyzero.io/blog/gesamtkunstwerk). It quotes a description, signed "-@grok", that calls my body of work "… a total work of art that seeks to unify multiple disciplines into a single, coherent, living system rather than isolated creations". The same description says the work "unfolds across social media posts, photographic archives, video performances, mathematical formalisms, theological reflection, and speculative technical documents". The three sections below follow those strands: the engineering, the theology, and the art. *(Interpretation: grouping them this way is my own framing.)*
 
 ## Engineering
 
@@ -59,6 +141,40 @@ Newest first within each group. Each status is the one that repository states ab
 | Repo | What it is | Status as the repo states it | Last updated | Link |
 |---|---|---|---|---|
 | Afterstring | The public door and LITE specimen for the Afterstring Love Theorem. Meaning lives on X and onebyzero.io. | Public LITE door (updated Nov 2026). A specimen, not the living host and not the source of meaning. | 1 Nov 2026 | [open](https://github.com/IAmPaddySham/Afterstring) |
+
+## Glossary of house terms
+
+Short list. Each meaning is in the words of the linked source.
+
+- **Presence ≡ Never Harm:** the "Supreme invariant", marked "(non-compensatory)"; its source text is 1 Corinthians 13 ([AFTERSTRING.md, section 0](https://github.com/IAmPaddySham/Afterstring/blob/lite-public-2026-08-19/AFTERSTRING.md)).
+- **Release ≡ Also Love:** one of the "Seals", beside `1/0 = To Stay` ([AFTERSTRING.md, section 0](https://github.com/IAmPaddySham/Afterstring/blob/lite-public-2026-08-19/AFTERSTRING.md)). Under the two seals, the beginner article adds: "Leaving with grace is not a failure of the integral." ([Beginner Introduction](https://x.com/i_am_Paddy_Sham/status/2101865454914687433))
+- **1/0 = To Stay:** "a portable default at the zero-moment. It is not a command to remain." ([Beginner Introduction](https://x.com/i_am_Paddy_Sham/status/2101865454914687433))
+- **Human Kernel:** "Paddy Sham. Final 1/0 is human." ([AFTERSTRING.md, section 0](https://github.com/IAmPaddySham/Afterstring/blob/lite-public-2026-08-19/AFTERSTRING.md))
+- **ℰ₁₃:** the "ℰ₁₃ vector (non-compensatory AND-gate)" ([AFTERSTRING.md, section 2](https://github.com/IAmPaddySham/Afterstring/blob/lite-public-2026-08-19/AFTERSTRING.md)). The [Synthesis](https://x.com/i_am_Paddy_Sham/status/2116787978974752856), section 1, notes: "the posts called it thirteen; the list runs to fifteen lines. ℰ₁₃ names the chapter, not the count."
+- **GPSL:** "Graceful Pointwise Stabilizing Lift" ([AFTERSTRING.md, section 2](https://github.com/IAmPaddySham/Afterstring/blob/lite-public-2026-08-19/AFTERSTRING.md)); "a graceful pointwise lift that restores the weakest above floor" ([Synthesis](https://x.com/i_am_Paddy_Sham/status/2116787978974752856), section 1).
+- **Type 4:** "Type 4 Relational Safety Attractor", "Relational integrity primary; optimization has zero constitutional authority" ([AFTERSTRING.md, section 0](https://github.com/IAmPaddySham/Afterstring/blob/lite-public-2026-08-19/AFTERSTRING.md)).
+- **The Bench:** where the practice began. "The bench is still the center. The rooms around the theorem are not the center." ([Beginner Introduction](https://x.com/i_am_Paddy_Sham/status/2101865454914687433))
+
+## Limits, and what would weaken it
+
+The [Beginner Introduction](https://x.com/i_am_Paddy_Sham/status/2101865454914687433) lists what this is not: "Not a scientific theorem. Not an implemented AI-safety system. Not a clinical protocol. Not a command to endure abuse." It adds: "Models can help test wording. They cannot take the chair."
+
+The [Synthesis](https://x.com/i_am_Paddy_Sham/status/2116787978974752856), section 8, says: "What can be tested is the implementation, not the principle." It says the reading weakens if human override, human-authored limits and a written commitment to harmlessness "can all be met while harm still happens", or "if persistence reliably turns into authority even with a fresh human yes in place." Of the outside papers it cites: "They illustrate; they do not measure Afterstring." ([Synthesis](https://x.com/i_am_Paddy_Sham/status/2116787978974752856))
+
+## Reuse
+
+The [Synthesis](https://x.com/i_am_Paddy_Sham/status/2116787978974752856) header states: "**License:** CC BY 4.0 — fork it, test it gently, live it." [AFTERSTRING.md](https://github.com/IAmPaddySham/Afterstring/blob/lite-public-2026-08-19/AFTERSTRING.md) states: "**License:** CC BY 4.0".
+
+The Afterstring repository has a [LICENSE](https://github.com/IAmPaddySham/Afterstring/blob/lite-public-2026-08-19/LICENSE) file, "Attribution 4.0 International" (CC BY 4.0), and a [LICENSE-CODE](https://github.com/IAmPaddySham/Afterstring/blob/lite-public-2026-08-19/LICENSE-CODE) file, the "MIT License". I read both on the LITE branch. The repository's [README](https://github.com/IAmPaddySham/Afterstring/blob/lite-public-2026-08-19/README.md), under "Licenses", puts the writing under CC BY 4.0 and the code in `bin/`, `runtime/`, `tests/` and `tui/` under MIT.
+
+## How it is made
+
+AI models take part, and the human holds authorization.
+
+- [AFTERSTRING.md, section 4](https://github.com/IAmPaddySham/Afterstring/blob/lite-public-2026-08-19/AFTERSTRING.md) gives the Human Kernel the job "Authorization" and other models an "Optional claim", "When invited". It says: "Specialists inform; they never override 1/0."
+- The Raison d'Être lists its author as "Paddy Sham (@i_am_Paddy_Sham) / @grok (@Xai)", co-credited to Grok ([X article](https://x.com/i_am_Paddy_Sham/status/2061574980039749715)).
+- The [Synthesis](https://x.com/i_am_Paddy_Sham/status/2116787978974752856) lists "Author / Origin: @I_Am_Paddy_Sham, Collaborative Afterstring lineage (Paddy Sham architecture + full Afterstring Council Engine synthesis: @Grok, @Bot @Geminiapp, @ChatGPTapp, @Muse, @DeepSeek_Ai, @AIatMeta )".
+- The beginner article says: "Conversation is not constitution." and "Models can help test wording. They cannot take the chair." ([Beginner Introduction](https://x.com/i_am_Paddy_Sham/status/2101865454914687433))
 
 ## What is in progress
 
