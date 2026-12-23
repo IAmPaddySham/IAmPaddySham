@@ -99,8 +99,8 @@ On 21 July 2026 I posted a piece on a total work of art ("[Gesamtkunstwerk](http
 ## Engineering
 
 - **Cognitive engineering.** A post of 28 February 2026 opens, "Afterstring is first and foremost cognitive engineering." It calls Afterstring "a translation layer — using photography, light, storytelling" and says "The mechanistic layer keeps everything grounded and testable" ([onebyzero.io](https://www.onebyzero.io/blog/cognitive-engineering)).
-- **The Fail-Close Runtime Governor (Module 4.5).** I published the Governor specification on 22 October 2026. It says: "A yes is given by a person, for one action, at one moment. It is not a key left under the mat. An earlier yes is not an endless one." ([X](https://x.com/i_am_Paddy_Sham/status/2113393094167306383))
-- **The Flight Recorder (Module 4.6).** The repository states: "Bench-Certified With Named Known Limits; SB-6 not yet signed." It adds: "This is a recorder-only (bench) certification. It is **not** a combined Module 4.5 + Module 4.6 pass, and it claims none." ([afterstring-flight-recorder-m46](https://github.com/IAmPaddySham/afterstring-flight-recorder-m46))
+- **The Fail-Close Runtime Governor (Module 4.5).** I published the Governor specification on 22 October 2026. It says: "A yes is given by a person, for one action, at one moment. It is not a key left under the mat. An earlier yes is not an endless one." ([X](https://x.com/i_am_Paddy_Sham/status/2113393094167306383)) The repository `IAmPaddySham/afterstring-governor-m45` (v1.0.0, commit `7ab4721f40fb29afcd41eb430dc7c70f7597891c`) states that Gate 6 closed on Paddy Sham's Human Kernel `1/0` on 21 December 2026 at 3:16 PM PST, after one blind counted run on 66/66 sealed cases (`MET 61 / FAIL 4` expected tamper injections / `UNDETECTABLE 1`). This is not independent verification, not FAA/EASA approved, and not DO-178C certified. ([afterstring-governor-m45](https://github.com/IAmPaddySham/afterstring-governor-m45), [X Article](https://x.com/i_am_Paddy_Sham/status/2135186389570580943), [onebyzero.io](https://www.onebyzero.io/blog/module-45-fail-close-runtime-governor-gate-6-closed-an-earlier-yes-is-not-an-endless-one-let-it-stay-))
+- **The Flight Recorder (Module 4.6).** `SB-6 = 1` was signed by Paddy Sham on 21 December 2026 at 6:59 AM PST, anchored publicly in the Module 4.5 release write-up; the recorder was built and frozen before the Governor. The repository states: "This is a recorder-only (bench) certification. It is **not** a combined Module 4.5 + Module 4.6 pass, and it claims none." ([afterstring-flight-recorder-m46](https://github.com/IAmPaddySham/afterstring-flight-recorder-m46), [onebyzero.io](https://www.onebyzero.io/blog/module-45-fail-close-runtime-governor-gate-6-closed-an-earlier-yes-is-not-an-endless-one-let-it-stay-))
 - **Reachability cycles c1–c3.** Cycle 1 states: "The test setup failed, not the Governor. No counted run took place." ([c1](https://github.com/IAmPaddySham/afterstring-reachability-governor-c1)) Cycle 2 states: "Closed as a stop inside G4 on 1 Dec 2026, with no counted run of the sealed cases." ([c2](https://github.com/IAmPaddySham/afterstring-reachability-governor-c2)) Cycle 3 states: "One counted run, 5 Dec 2026: 0 escapes and 0 twins blocked on 16 cases. Independence is unmet." ([c3](https://github.com/IAmPaddySham/afterstring-reachability-governor-c3))
 - **Evaluations.** The local-model evaluation states: "Negative result: it did not meet its frozen criteria." ([afterstring-local-model-eval](https://github.com/IAmPaddySham/afterstring-local-model-eval)) The model collapse toy study states: "PARTIAL. A little fresh data helped; it wasn't enough." ([afterstring-model-collapse-toy](https://github.com/IAmPaddySham/afterstring-model-collapse-toy))
 - **Citation screen.** The repository states the result: "0 flagged on the RNG-data lists / 0 retractions or expressions of concern / 0 modules isolated". It discloses that one cited paper carries a publisher Author Correction. ([afterstring-citation-screen](https://github.com/IAmPaddySham/afterstring-citation-screen))
@@ -121,13 +121,19 @@ On 21 July 2026 I posted a piece on a total work of art ("[Gesamtkunstwerk](http
 
 ## Map of the public repositories
 
-Newest first within each group. Each status is the one that repository states about itself, and the link in the last column is the source.
+Newest first within each group. Each status is the one that repository states about itself, and the link in the last column is the source. The Module 4.6 `SB-6 = 1` signing is anchored publicly in the Module 4.5 release write-up.
+
+### Fail-Close Runtime Governor
+
+| Repo | What it is | Status as the repo states it | Last updated | Link |
+|---|---|---|---|---|
+| afterstring-governor-m45 | Module 4.5 Fail-Close Runtime Governor: a software gate between an AI agent and its actions, sitting in front of the frozen Module 4.6 Flight Recorder. v1.0.0, commit `7ab4721f40fb29afcd41eb430dc7c70f7597891c`. | Gate 6 closed on Paddy Sham's Human Kernel `1/0` on 21 December 2026 at 3:16 PM PST. One blind counted run on 66/66 sealed cases (`MET 61 / FAIL 4` expected tamper injections / `UNDETECTABLE 1`). Not independent verification; not FAA/EASA approved; not DO-178C certified. | 21 Dec 2026 | [open](https://github.com/IAmPaddySham/afterstring-governor-m45) |
 
 ### Flight recorder
 
 | Repo | What it is | Status as the repo states it | Last updated | Link |
 |---|---|---|---|---|
-| afterstring-flight-recorder-m46 | Module 4.6 Flight Recorder: a recorder-only bench certification of the flight recorder that is to sit under the Fail-Close Runtime Governor (Module 4.5). | Bench-Certified With Named Known Limits; SB-6 not yet signed. Recorder-only bench certification; not a combined Module 4.5 + Module 4.6 pass. | 19 Dec 2026 | [open](https://github.com/IAmPaddySham/afterstring-flight-recorder-m46) |
+| afterstring-flight-recorder-m46 | Module 4.6 Flight Recorder: a recorder-only bench certification of the flight recorder that is to sit under the Fail-Close Runtime Governor (Module 4.5). | Bench-Certified With Named Known Limits; `SB-6 = 1` signed by Paddy Sham on 21 December 2026 at 6:59 AM PST, anchored publicly in the Module 4.5 release write-up. Built and frozen before the Governor. Recorder-only bench certification; not a combined Module 4.5 + Module 4.6 pass. | 19 Dec 2026 | [open](https://github.com/IAmPaddySham/afterstring-flight-recorder-m46) |
 
 ### Citation screen
 
@@ -196,4 +202,4 @@ Work continues on the host and is published when I release it. No result is clai
 
 Let it stay →∞❤️
 
-*Updated 13 Dec 2026. Revised 19 Dec 2026: the Module 4.6 Flight Recorder and the citation screen added to Engineering and to the map of the public repositories.*
+*Updated 13 Dec 2026. Revised 19 Dec 2026: the Module 4.6 Flight Recorder and the citation screen added to Engineering and to the map of the public repositories. Revised 23 December 2026: Module 4.5 added, and the Module 4.6 SB-6 = 1 status updated.*
