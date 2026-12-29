@@ -146,7 +146,7 @@ Newest first within each group. Each status is the one that repository states ab
 
 | Repo | What it is | Status as the repo states it | Last updated | Link |
 |---|---|---|---|---|
-| afterstring-citation-screen | An inspection package for a citation screen of the external academic citations in the Afterstring public corpus, against two December 2026 RNG-data audit lists and the Retraction Watch database. | 0 flagged on the RNG-data lists / 0 retractions or expressions of concern / 0 modules isolated. One cited paper carries a publisher Author Correction. | 17 Dec 2026 | [open](https://github.com/IAmPaddySham/afterstring-citation-screen) |
+| afterstring-citation-screen | An inspection package for a citation screen of the external academic citations in the Afterstring public corpus, against two December 2026 RNG-data audit lists and the Retraction Watch database. | 0 flagged on the RNG-data lists / 0 retractions or expressions of concern / 0 modules isolated. One cited paper carries a publisher Author Correction. | 29 Dec 2026 | [open](https://github.com/IAmPaddySham/afterstring-citation-screen) |
 
 ### Governor reachability cycles
 
