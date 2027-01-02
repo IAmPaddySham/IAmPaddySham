@@ -124,6 +124,8 @@ On 21 July 2026 I posted a piece on a total work of art ("[Gesamtkunstwerk](http
 
 Newest first within each group. Each status is the one that repository states about itself, and the link in the last column is the source. The Module 4.6 `SB-6 = 1` signing is anchored publicly in the Module 4.5 release write-up.
 
+> **Addendum — 1 January 2027:** [Afterstring Federation Principles v1.0](https://github.com/IAmPaddySham/afterstring-federation-principles) ([full document at tag v1.0](https://github.com/IAmPaddySham/afterstring-federation-principles/blob/v1.0/AFTERSTRING_FEDERATION_PRINCIPLES_v1.0.md)). The [Federation README](https://github.com/IAmPaddySham/afterstring-federation-principles) describes this document as paper and specification only, not certification.
+
 ### Defect & Deferral Registry
 
 | Repo | What it is | Status as the repo states it | Last updated | Link |
